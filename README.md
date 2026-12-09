@@ -108,7 +108,7 @@ The basin maps (Figs. A1, E3, S4, S5) use the layers in `data/gis/`; without the
 
 ## Citation
 
-If you use this code, please cite the article and this repository (DOI to be added); see `CITATION.cff`.
+If you use this code, please cite the article and this repository ([doi:10.5281/zenodo.25022236](https://doi.org/10.5281/zenodo.25022236)); see `CITATION.cff`.
 
 ## Licence
 
