@@ -14,9 +14,8 @@ from pathlib import Path
 
 import requests
 
-# Zenodo concept record of the dataset; the latest version is downloaded.
-# Not published yet: set the record number here once the dataset is on Zenodo.
-ZENODO_RECORD = None
+# Zenodo record of the dataset (doi:10.5281/zenodo.25019195); the latest version is downloaded.
+ZENODO_RECORD = '25019195'
 DATA_DIR = Path(__file__).resolve().parent / 'data'
 
 

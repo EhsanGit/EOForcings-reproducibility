@@ -36,7 +36,7 @@ references:
         given-names: "Luis"
   - type: dataset
     title: "Derived data for: Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling"
-    # doi: 10.5281/zenodo.XXXXXXX   (add once the dataset is published)
+    doi: 10.5281/zenodo.25019195
     authors:
       - family-names: Modiri
         given-names: Ehsan

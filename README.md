@@ -6,7 +6,7 @@ This repository contains the code to reproduce the figures, tables and statistic
 
 The study calibrates the mesoscale Hydrologic Model (mHM) at about 1 km in the Po, Rhine and Tugela basins with two precipitation forcings, HYPER-P (H) and the conventional product (E: EMO-1 in the Po and Rhine, CHIRPS in the Tugela). The calibrations target EO soil moisture (SM) and evapotranspiration (ET) patterns with two spatial objectives, SPAEF and the pattern dissimilarity (PD), without or with discharge (Q) in the objective, and are compared with uncalibrated runs (Default) and runs calibrated on discharge alone (Q-cal). Skill is the daily Kling–Gupta efficiency (KGE) and its components at 166 gauges in the Po, 368 in the Rhine and 22 in the Tugela, 2007–2022. A Europe-wide test runs two of the calibrated parameter sets with both precipitation products at 1,990 gauges.
 
-The scripts start from the gauge-level scores and diagnostics of all runs. These are archived separately on Zenodo (DOI to be added), together with the final parameter sets and the logs of the calibrations. The model simulations of the reference runs are listed in the 4DHydro Open Science Catalogue (https://4dhydro.eu/catalog/).
+The scripts start from the gauge-level scores and diagnostics of all runs. These are archived separately on Zenodo ([doi:10.5281/zenodo.25019195](https://doi.org/10.5281/zenodo.25019195)), together with the final parameter sets and the logs of the calibrations. The model simulations of the reference runs are listed in the 4DHydro Open Science Catalogue (https://4dhydro.eu/catalog/).
 
 ## Quick start
 
