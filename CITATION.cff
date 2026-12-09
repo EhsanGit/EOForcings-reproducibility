@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the accompanying article."
+title: "Codebase for: Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling"
+authors:
+  - family-names: Modiri
+    given-names: Ehsan
+    affiliation: "Helmholtz Centre for Environmental Research - UFZ"
+    orcid: "https://orcid.org/0000-0002-4432-0343"
+version: 1.0.0
+# doi: 10.5281/zenodo.XXXXXXX   (add once the code is archived on Zenodo)
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/EhsanGit/EOForcings-reproducibility"
+keywords:
+  - hydrological modelling
+  - Earth observation
+  - precipitation
+  - calibration
+  - spatial patterns
+  - mHM
+  - Kling-Gupta efficiency
+  - 4DHydro
+references:
+  - type: article
+    title: "Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling"
+    journal: "EGU Earth Observation"
+    status: submitted
+    authors:
+      - family-names: "Modiri"
+        given-names: "Ehsan"
+      - family-names: "Filippucci"
+        given-names: "Paolo"
+      - family-names: "Brocca"
+        given-names: "Luca"
+      - family-names: "Samaniego"
+        given-names: "Luis"
+  - type: dataset
+    title: "Derived data for: Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling"
+    # doi: 10.5281/zenodo.XXXXXXX   (add once the dataset is published)
+    authors:
+      - family-names: Modiri
+        given-names: Ehsan

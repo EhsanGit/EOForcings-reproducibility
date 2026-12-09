@@ -1,0 +1,25 @@
+{
+  "title": "Codebase for: Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Python code to reproduce the figures, tables and statistics of the manuscript <em>Earth Observation Precipitation and Calibration Targets for Kilometre-Scale Hydrological Modelling</em> (submitted to EGU Earth Observation). The study calibrates the mesoscale Hydrologic Model (mHM) at about 1&nbsp;km in the Po, Rhine and Tugela basins with EO-based (HYPER-P) or conventional (EMO-1, CHIRPS) precipitation against EO soil moisture and evapotranspiration patterns, with the SPAEF and pattern dissimilarity objectives and with or without discharge, and tests the two precipitation forcings over Europe.</p><p>The repository also contains the workflow (<code>pipeline/</code>) that computed the gauge-level scores from the model simulations. The scripts start from the derived data archived separately on Zenodo; <code>download_data.py</code> retrieves them and <code>run_all.py</code> regenerates all outputs.</p>",
+  "creators": [
+    {
+      "name": "Modiri, Ehsan",
+      "affiliation": "Helmholtz Centre for Environmental Research - UFZ",
+      "orcid": "0000-0002-4432-0343"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "hydrological modelling",
+    "Earth observation",
+    "precipitation",
+    "calibration",
+    "spatial patterns",
+    "mHM",
+    "Kling-Gupta efficiency",
+    "4DHydro"
+  ],
+  "language": "eng"
+}
